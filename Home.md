@@ -1,7 +1,7 @@
 Welcome to the Tournament-masterpiece wiki!
 app name is WIP
 
-##What is tournament-masterpiece ?
+# What is tournament-masterpiece ?
 It's a webapp/website that offers tools to create, participate, or just follow tournaments.
 It aims 3 kinds of users : 
 - those who want to host their own tournament
